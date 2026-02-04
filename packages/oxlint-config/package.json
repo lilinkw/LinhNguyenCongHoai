@@ -1,0 +1,17 @@
+{
+  "name": "@99tech/oxlint-config",
+  "version": "1.0.0",
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "oxlint": "^1.43.0"
+  },
+  "type": "module",
+  "private": true,
+  "exports": {
+    "base": "./base.oxlint.json",
+    "next": "./next.oxlint.json",
+    "react-internal": "./react-internal.oxlint.json",
+    "vitest": "./vitest.oxlint.json"
+  }
+}
